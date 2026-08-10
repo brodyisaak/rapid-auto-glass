@@ -1,0 +1,14 @@
+.DS_Store
+.firecrawl/
+.next/
+node_modules/
+.vercel/
+.env*
+!.env.example
+.data/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.playwright-cli/
+output/playwright/
